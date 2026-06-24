@@ -1,0 +1,176 @@
+# ==============================================================================
+# ArchSim-MIC1 .gitignore
+# Sanitized for Clean Code compliance
+# ==============================================================================
+
+# ==============================================================================
+# BUILD ARTIFACTS (C/C++)
+# ==============================================================================
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+*.d
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.dwo
+
+# Build directories
+obj/
+build/
+dist/
+.build/
+
+# Project-specific binaries (root)
+mic1_simulator
+mic1asm
+
+# Assembled binaries
+examples/
+tests/
+
+# ==============================================================================
+# BUILD ARTIFACTS (Go/TUI)
+# ==============================================================================
+
+# Go binaries in tui/
+tui/archsim-tui
+tui/tui
+tui/main
+
+# Go vendor (if using vendoring)
+tui/vendor/
+vendor/
+
+# ==============================================================================
+# TEST ARTIFACTS
+# ==============================================================================
+
+# Test binaries (keep .c and .h files)
+tests/**/test_*
+!tests/**/*.c
+!tests/**/*.h
+!tests/**/test_*.c
+
+# Assembled binary outputs
+*.bin
+tests/**/*.bin
+
+# Scripts directory outputs
+scripts/
+
+# ==============================================================================
+# REFERENCE MATERIALS (Copyright/Local only)
+# ==============================================================================
+
+reference/
+docs/GIT_WORKFLOW.md
+
+# ==============================================================================
+# CLAUDE/AI CONTEXT (Local development only)
+# ==============================================================================
+
+.claude/
+.claudesquad.md
+AGENT_PROMPTS_MANUAL.md
+*.claude.md
+
+# ==============================================================================
+# AGILE/PROJECT MANAGEMENT (Local context only)
+# ==============================================================================
+
+.agile/
+
+# ==============================================================================
+# IDE & EDITOR
+# ==============================================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# OS FILES
+# ==============================================================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+
+# ==============================================================================
+# TEMPORARY & LOG FILES
+# ==============================================================================
+
+*.tmp
+*.temp
+*.bak
+*.log
+*.cache
+
+# Debug logs
+tui_debug.log
+debug.log
+
+# ==============================================================================
+# CMAKE (if used)
+# ==============================================================================
+
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+compile_commands.json
+
+# ==============================================================================
+# MISC
+# ==============================================================================
+
+# Kernel Module artifacts (legacy)
+*.mod.c
+*.mod.o
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# Node (if any tooling uses it)
+node_modules/
