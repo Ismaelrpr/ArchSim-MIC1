@@ -62,7 +62,7 @@ mic1asm
 
 # Assembled binaries
 examples/
-tests/
+#tests/
 
 # ==============================================================================
 # BUILD ARTIFACTS (Go/TUI)
